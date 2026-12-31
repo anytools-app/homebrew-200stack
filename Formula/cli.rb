@@ -1,25 +1,25 @@
 class Cli < Formula
   desc "200stack の CLI"
   homepage "https://www.200stack.com/ai/"
-  version "0.8.0"
+  version "0.8.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/anytools-app/homebrew-200stack/releases/download/stack200-cli-v0.8.0/stack200-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "cb973ff78caed043c97eb951ab8809d78cb1913e40b808d916c27f6491831f59"
+      url "https://github.com/anytools-app/homebrew-200stack/releases/download/stack200-cli-v0.8.1/stack200-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "0030eb96b20098194b1cecf70470db6f482018127d87104866f4e1b94096b9cc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/anytools-app/homebrew-200stack/releases/download/stack200-cli-v0.8.0/stack200-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "7ce0dcf0eecb48210a477f9038a813e48dd4a529e82249e4143d36094eee646a"
+      url "https://github.com/anytools-app/homebrew-200stack/releases/download/stack200-cli-v0.8.1/stack200-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "55b6492097033b262641dfb6a2abe586c55304f16356cbac612a100305656f43"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/anytools-app/homebrew-200stack/releases/download/stack200-cli-v0.8.0/stack200-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "65adecd5add359bfae7071d9dbbf9b26d9e33343d1a16bae374a1b086769804a"
+      url "https://github.com/anytools-app/homebrew-200stack/releases/download/stack200-cli-v0.8.1/stack200-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "5241450d6045e732d678adfc23ee172812c3d056a643345e4a807b6011f35179"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/anytools-app/homebrew-200stack/releases/download/stack200-cli-v0.8.0/stack200-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "97488dc913cdaaa07cc6f568f45537c0461744dbda7d708cdb612591d579fefb"
+      url "https://github.com/anytools-app/homebrew-200stack/releases/download/stack200-cli-v0.8.1/stack200-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "12c535feb9573f0f68ed1a4d8ee64dd217f3677a20fb15455c19ce5168af0875"
     end
   end
 
